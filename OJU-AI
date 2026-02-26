@@ -1,0 +1,3 @@
+pip install fastapi uvicorn langchain faiss-cpu langchain-openai python-multipart
+export OPENAI_API_KEY='your-key-here'
+python main.py
